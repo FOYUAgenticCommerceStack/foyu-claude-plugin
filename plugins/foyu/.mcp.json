@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "foyu-developers": { "type": "http", "url": "https://foyu.ai/developers/mcp" }
+  }
+}

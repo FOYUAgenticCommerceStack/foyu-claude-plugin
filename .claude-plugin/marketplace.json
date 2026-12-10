@@ -1,0 +1,13 @@
+{
+  "name": "foyu",
+  "owner": { "name": "FOYU" },
+  "metadata": { "description": "FOYU's plugin for building agents on the FOYU agentic commerce stack. Private preview, test mode." },
+  "plugins": [
+    {
+      "name": "foyu",
+      "source": "./plugins/foyu",
+      "description": "Connects FOYU's developer MCP server and adds skills for store agents, Commerce Tools, Agent Store listing and FOYU's mandate and policy rules.",
+      "version": "0.1.0"
+    }
+  ]
+}
