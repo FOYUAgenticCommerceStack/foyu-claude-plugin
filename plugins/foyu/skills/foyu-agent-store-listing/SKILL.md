@@ -5,7 +5,7 @@ description: Take an agent from idea to a FOYU Agent Store listing - manifest, F
 
 # Listing an agent on the FOYU Agent Store
 
-Listed agents run on FOYU Trust inside the mandate of the person who switches them on. They are ranked by results only (success, refunds, speed, safety incidents), never by payment. They are paid per successful result through FOYU Pay, minus FOYU's take rate. Test mode in the preview.
+Listed agents run on FOYU Trust inside the mandate of the person who switches them on. They are ranked by results only (success, refunds, speed, safety incidents), never by payment. They are paid per successful result through FOYU Pay, minus FOYU's take rate.
 
 ## The Agent Safety Protocol (DP-17), in five parts
 

@@ -1,7 +1,7 @@
 {
   "name": "foyu",
   "owner": { "name": "FOYU" },
-  "metadata": { "description": "FOYU's plugin for building agents on the FOYU agentic commerce stack. Private preview, test mode." },
+  "metadata": { "description": "FOYU's plugin for building agents on the FOYU agentic commerce stack." },
   "plugins": [
     {
       "name": "foyu",
