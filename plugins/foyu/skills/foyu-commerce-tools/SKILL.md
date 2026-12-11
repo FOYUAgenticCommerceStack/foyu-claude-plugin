@@ -27,4 +27,4 @@ Four tools, each reached through a **connection**: a mandate the owner signs wit
 
 Inputs: `price.update` takes `{ "sku": "...", "priceMinor": 2800 }`; `stock.update` takes `{ "sku": "...", "inStock": false }`.
 
-Over HTTP the same routes are `GET /api/v1/developer/tools` and `POST /api/v1/developer/tools/call`; an API key needs `tools:read`, and `tools:write` for writes. Test mode only.
+Over HTTP the same routes are `GET /api/v1/developer/tools` and `POST /api/v1/developer/tools/call`; an API key needs `tools:read`, and `tools:write` for writes.

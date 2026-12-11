@@ -1,7 +1,7 @@
 {
   "name": "foyu",
   "version": "0.1.0",
-  "description": "Build agents on FOYU: the developer MCP server (docs, sandbox, Commerce Tools, Agent Store, DP-17 safety check) plus skills that teach FOYU's rules. Private preview, test mode.",
+  "description": "Build agents on FOYU: the developer MCP server (docs, sandbox, Commerce Tools, Agent Store, DP-17 safety check) plus skills that teach FOYU's rules.",
   "author": { "name": "FOYU" },
   "homepage": "https://foyu.ai/docs/mcp#developers",
   "keywords": ["foyu", "agentic-commerce", "mcp", "agents"]
