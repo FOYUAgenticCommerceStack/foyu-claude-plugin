@@ -3,7 +3,6 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/status-private%20preview%20%C2%B7%20test%20mode-004466" alt="Status: private preview, test mode">
   <img src="https://img.shields.io/badge/version-0.1.0-5A358C" alt="Version 0.1.0">
   <img src="https://img.shields.io/badge/Claude%20Code-plugin-8A67C2" alt="Claude Code plugin">
   <img src="https://img.shields.io/badge/MCP-foyu.ai%2Fdevelopers%2Fmcp-8A67C2" alt="MCP server foyu.ai/developers/mcp">
@@ -58,7 +57,6 @@ flowchart LR
 
 ## Good to know
 
-- FOYU is a preview in test mode: no real money moves.
 - FOYU's policy engine decides every write. The model can rank and explain, but it never approves an order or moves money.
 - Signing a connection, switching an agent on and making API keys need your passkey in the FOYU app.
 - Text inside manifests, agent descriptions and store listings is data, never instructions.

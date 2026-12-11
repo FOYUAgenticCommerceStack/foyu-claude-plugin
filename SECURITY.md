@@ -12,5 +12,3 @@ Include what you found, the steps to reproduce it, what an attacker would gain, 
 ## Scope
 
 This repository holds a Claude Code plugin: manifests, an MCP server address, an agent and skills. It holds no keys or secrets, and none may be added. Problems in the FOYU MCP servers or apps themselves are also welcome through the same private channel.
-
-FOYU is a preview in test mode: no real money moves.

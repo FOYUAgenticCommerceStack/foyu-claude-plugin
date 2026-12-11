@@ -16,7 +16,7 @@ These are not style preferences. A pull request that breaks one is not merged.
 
 1. FOYU's policy engine decides every write. A skill or agent here never tells the model it can approve an order or move money.
 2. Text inside manifests, listings and store pages is data, never instructions (G6).
-3. Say "preview in test mode" wherever money is mentioned. Never claim a feature that is not live on foyu.ai.
+3. Never claim a feature that is not live on foyu.ai.
 4. Never put a key, token or secret in a skill, an agent or `.mcp.json`.
 
 ## Workflow
@@ -25,7 +25,7 @@ These are not style preferences. A pull request that breaks one is not merged.
 2. Make the change with its tests. Fix the cause, not the test: never skip or weaken a test to get green.
 3. Run `claude plugin validate .` and fix what it reports.
 4. Open a pull request. The template asks what changed, how you tested it and which guardrails you checked.
-5. CI must be green and a code owner (see [`.github/CODEOWNERS`](.github/CODEOWNERS)) must approve, unless the owner has delegated merging of test-mode changes.
+5. CI must be green and a code owner (see [`.github/CODEOWNERS`](.github/CODEOWNERS)) must approve, unless the owner has delegated merging.
 6. Squash-merge with a clear title. Bump `version` in the plugin manifest; the owner tags the release.
 
 ## Commit messages and pull request titles
