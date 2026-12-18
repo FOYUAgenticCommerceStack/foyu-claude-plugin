@@ -65,7 +65,10 @@ function walk(dir, out = []) {
 }
 for (const file of walk(root)) {
   const text = readFileSync(file, 'utf8').replace(/```[\s\S]*?```/g, '');
+  // Links inside HTML comments (the README's empty screenshot slots) are not links yet.
+  const comments = [...text.matchAll(/<!--[\s\S]*?-->/g)].map((c) => [c.index, c.index + c[0].length]);
   for (const m of text.matchAll(/\]\(([^)\s]+)\)|src="([^"]+)"/g)) {
+    if (comments.some(([a, b]) => m.index >= a && m.index < b)) continue;
     const target = (m[1] ?? m[2]).split('#')[0];
     if (!target || /^(https?:|mailto:|#)/.test(target)) continue;
     if (!existsSync(resolve(dirname(file), target))) fail(`${file.slice(root.length + 1)}: broken link ${target}`);
