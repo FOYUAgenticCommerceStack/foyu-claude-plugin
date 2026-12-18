@@ -64,7 +64,7 @@ function walk(dir, out = []) {
   return out;
 }
 for (const file of walk(root)) {
-  const text = readFileSync(file, 'utf8').replace(/```[\s\S]*?```/g, '');
+  const text = readFileSync(file, 'utf8').replace(/```[\s\S]*?```/g, '').replace(/<!--[\s\S]*?-->/g, ''); // code blocks and comments (screenshot slots) are not links
   for (const m of text.matchAll(/\]\(([^)\s]+)\)|src="([^"]+)"/g)) {
     const target = (m[1] ?? m[2]).split('#')[0];
     if (!target || /^(https?:|mailto:|#)/.test(target)) continue;
