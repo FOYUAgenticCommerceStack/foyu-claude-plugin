@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-0.1.0-5A358C" alt="Version 0.1.0">
+  <img src="https://img.shields.io/badge/version-0.1.1-5A358C" alt="Version 0.1.1">
   <img src="https://img.shields.io/badge/Claude%20Code-plugin-8A67C2" alt="Claude Code plugin">
   <img src="https://img.shields.io/badge/MCP-foyu.ai%2Fdevelopers%2Fmcp-8A67C2" alt="MCP server foyu.ai/developers/mcp">
 </p>
