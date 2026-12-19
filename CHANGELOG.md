@@ -3,6 +3,12 @@
 Every notable change to the FOYU plugin for Claude Code, newest first. Entries come from merged pull requests; each links to its pull request for the detail.
 
 
+## 0.1.1 (19 Dec 2026)
+
+- Freeze sweep: GitHub Actions updated (checkout 7, setup-node 7, upload-artifact 7).
+- Repo shell: agent, testing and release guides, bots, pinned actions, Buzz-layout README ([#4](https://github.com/FOYUAgenticCommerceStack/foyu-claude-plugin/pull/4))
+- CI checks, CHANGELOG and LICENSE ([#3](https://github.com/FOYUAgenticCommerceStack/foyu-claude-plugin/pull/3))
+
 ## 0.1.0 (11 Dec 2026)
 
 - Brand: FOYU lockup logo, new banner ([#2](https://github.com/FOYUAgenticCommerceStack/foyu-claude-plugin/pull/2))

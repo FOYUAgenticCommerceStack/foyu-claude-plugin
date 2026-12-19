@@ -7,7 +7,7 @@
       "name": "foyu",
       "source": "./plugins/foyu",
       "description": "Connects FOYU's developer MCP server and adds skills for store agents, Commerce Tools, Agent Store listing and FOYU's mandate and policy rules.",
-      "version": "0.1.0"
+      "version": "0.1.1"
     }
   ]
 }
