@@ -3,6 +3,10 @@
 Every notable change to the FOYU plugin for Claude Code, newest first. Entries come from merged pull requests; each links to its pull request for the detail.
 
 
+## Unreleased
+
+- README: links to the docs of Pay, Bridge, Trust and Foundry.
+
 ## 0.1.1 (19 Dec 2026)
 
 - Freeze sweep: GitHub Actions updated (checkout 7, setup-node 7, upload-artifact 7).
