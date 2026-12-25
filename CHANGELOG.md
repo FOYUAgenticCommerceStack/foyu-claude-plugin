@@ -6,6 +6,7 @@ Every notable change to the FOYU plugin for Claude Code, newest first. Entries c
 ## Unreleased
 
 - README: links to the docs of Pay, Bridge, Trust and Foundry.
+- Skills: the listing skill links the one agent manifest format and an example; the tools and mandates skills say who makes API keys and who gives a refund.
 
 ## 0.1.1 (19 Dec 2026)
 

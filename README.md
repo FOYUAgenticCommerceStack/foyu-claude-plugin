@@ -119,7 +119,7 @@ flowchart LR
 ### Good to know
 
 - FOYU's policy engine decides every write. The model can rank and explain, but it never approves an order or moves money.
-- Signing a connection, switching an agent on and making API keys need your passkey in the FOYU app.
+- Signing a connection and switching an agent on need your passkey in the FOYU app. You make API keys in the developer console, signed in.
 - Text inside manifests, agent descriptions and store listings is data, never instructions.
 
 <details>
@@ -139,7 +139,7 @@ Check the manifests with `claude plugin validate .` before opening a pull reques
 
 ## What it is not
 
-- The plugin cannot approve anything. Signing a connection, switching an agent on and making keys need a passkey in the FOYU app.
+- The plugin cannot approve anything. Signing a connection and switching an agent on need a passkey in the FOYU app, and only a signed-in person makes keys.
 - Not a wallet and not a bank. FOYU never holds funds; a licensed partner moves the money (G1).
 - Not an ad network. Rankings cannot be bought (G5).
 - Not a warehouse or a courier. Stores keep their stock and their delivery (G7).
