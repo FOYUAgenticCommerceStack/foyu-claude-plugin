@@ -18,7 +18,7 @@ Listed agents run on FOYU Trust inside the mandate of the person who switches th
 ## Steps with the FOYU MCP tools
 
 1. `preview_trust_agent` (no skill: lists skills) to see the A2A card, MCP tools and intent mandate your agent would publish.
-2. `check_agent_manifest` until it passes the listing rules.
+2. `check_agent_manifest` until it passes the listing rules. There is one manifest format, `AgentManifest`: [schema](https://github.com/FOYUAgenticCommerceStack/foyu-schemas/blob/main/json/agent-manifest.schema.json), [example](https://github.com/FOYUAgenticCommerceStack/foyu-schemas/blob/main/examples/agent-manifest.json).
 3. Submit the agent in the FOYU console (Build), then `certify_agent`. Fix each failed area and submit a new version.
 4. `search_agents` and `get_agent_details` to see how listed agents compare.
 5. `get_earnings` for runs, paid results and FOYU's share.

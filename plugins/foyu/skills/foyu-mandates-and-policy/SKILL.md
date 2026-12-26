@@ -23,4 +23,6 @@ FOYU separates who may act from who decides.
 
 ## What an assistant can't do over MCP
 
-Sign a mandate or connection, switch an agent on, make an API key, say yes to an order, refund or charge. Those need the person's passkey in the FOYU app.
+- **Sign a mandate or a connection, switch an agent on, say yes to an order.** These need the person's passkey in the FOYU app.
+- **Make an API key.** The signed-in person makes it in the developer console, under Keys.
+- **Refund or charge.** A real refund is given by a person at the store, in the merchant app. `refund.create` in Commerce Tools works only in the sandbox, on a made-up payment.

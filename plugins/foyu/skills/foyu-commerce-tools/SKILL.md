@@ -27,4 +27,6 @@ Four tools, each reached through a **connection**: a mandate the owner signs wit
 
 Inputs: `price.update` takes `{ "sku": "...", "priceMinor": 2800 }`; `stock.update` takes `{ "sku": "...", "inStock": false }`.
 
+`refund.create` works only in the sandbox, on a made-up payment. A real refund is given by a person at the store, in the merchant app; no assistant or API key can give one.
+
 Over HTTP the same routes are `GET /api/v1/developer/tools` and `POST /api/v1/developer/tools/call`; an API key needs `tools:read`, and `tools:write` for writes.
