@@ -1,0 +1,9 @@
+{
+  "historic": [
+    "CHANGELOG.md"
+  ],
+  "otherRepos": [
+    "docs/project-knowledge.md",
+    "docs/stack-status.md"
+  ]
+}

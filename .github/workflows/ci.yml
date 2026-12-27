@@ -19,6 +19,8 @@ jobs:
           node-version: 22
       - name: Check manifests, skills, agents, links and changelog
         run: node scripts/check-plugin.mjs
+      - name: Pages name files, versions and repositories that exist
+        run: node scripts/docs-check.mjs
       - name: Validate with Claude Code
         run: npx --yes @anthropic-ai/claude-code plugin validate .
 

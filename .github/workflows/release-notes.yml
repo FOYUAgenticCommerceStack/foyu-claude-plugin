@@ -1,0 +1,29 @@
+# Fills the text of a published release from CHANGELOG.md when it was published without any.
+# It never touches a release that already has text. Run it by hand to fill older blank ones.
+name: Release notes
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  notes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write # edit the release text; nothing is pushed
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main # the newest CHANGELOG.md, whichever tag was published
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+      - run: node scripts/release-notes.mjs --fill-blank
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
