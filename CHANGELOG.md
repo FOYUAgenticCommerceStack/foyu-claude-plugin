@@ -5,6 +5,7 @@ Every notable change to the FOYU plugin for Claude Code, newest first. Entries c
 
 ## Unreleased
 
+- CI fails when a page names a file, link or repository that does not exist. A release published without notes gets them from this file (`.github/workflows/release-notes.yml`).
 - README: links to the docs of Pay, Bridge, Trust and Foundry.
 - Skills: the listing skill links the one agent manifest format and an example; the tools and mandates skills say who makes API keys and who gives a refund.
 
